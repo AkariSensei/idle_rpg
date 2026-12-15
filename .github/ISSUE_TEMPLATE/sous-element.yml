@@ -1,0 +1,41 @@
+name: Sous-élément de version
+description: Un sous-élément 0.X.Y de la roadmap, à développer dans une PR.
+title: '[0.X.Y] '
+labels: ['type: feature']
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Le numéro du sous-élément, par exemple 0.1.1.
+      placeholder: 0.1.1
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section du cahier des charges
+      placeholder: 4.2 Statistiques
+    validations:
+      required: true
+  - type: textarea
+    id: objectif
+    attributes:
+      label: Objectif
+      description: Ce que le joueur ou le code peut faire une fois ce sous-élément terminé.
+    validations:
+      required: true
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères d'acceptation
+      description: Chaque critère doit pouvoir être vérifié, par un test ou à la main.
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: hors-perimetre
+    attributes:
+      label: Hors périmètre
+      description: Ce qui ne fait pas partie de ce sous-élément.
